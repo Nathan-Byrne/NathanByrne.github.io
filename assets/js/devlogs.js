@@ -1,5 +1,15 @@
 const devlogs = [
 	{
+		title: "Boardbreakers Devlog (Pre-Reveal #2)",
+		date: "XXXX-XX-xx",
+		project: "Boardbreakers",
+		tags: [],
+		blurb: "A summary of work completed and expanded on in ???.",
+		cover: "",
+		images: [],
+		content: `Include: Networking (gameplay focused, locked to same versions), lobby (player + gameplay settings), created characters, created vendors, manager scenes, rich presence updates, board creation improvments, mockup playthrough takeaways.`
+	},
+	{
 		title: "Boardbreakers Devlog (Pre-Reveal #1)",
 		date: "2026-11-19",
 		project: "Boardbreakers",
